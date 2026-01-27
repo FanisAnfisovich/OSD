@@ -8,7 +8,7 @@ class UPSD:
         self.enter = enter
         print(enter)
 
-        # Изменения для Артура 16_09
+        # Изменения для Артура 27,01
 
 
 
